@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "signup-background",
+      "description": "Students collaborating on a project in a modern university setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1543295523-78c9bbdba65c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVkZW50cyUyMGNvbGxhYm9yYXRpbmd8ZW58MHx8fHwxNzY0MjM5ODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students collaborating"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Profile picture of Priya Sharma",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDI3NzgyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Profile picture of Rohan Das",
+      "imageUrl": "https://images.unsplash.com/photo-1522556189639-b150ed9c4330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQyNTExNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "Profile picture of Anika Patel",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY0MjM4MjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user-avatar-4",
+      "description": "Profile picture of Sameer Khan",
+      "imageUrl": "https://images.unsplash.com/photo-1557862921-37829c790f19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBnbGFzc2VzfGVufDB8fHx8MTc2NDI2NTI5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man glasses"
+    },
+    {
+      "id": "post-image-1",
+      "description": "Photo of a hackathon event in progress.",
+      "imageUrl": "https://images.unsplash.com/photo-1731160807880-daf859b64420?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYWNrYXRob24lMjBldmVudHxlbnwwfHx8fDE3NjQyMzk0MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hackathon event"
+    },
+    {
+      "id": "post-image-2",
+      "description": "Students presenting their project on a stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1660795468878-d9d8d75967b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdHVkZW50cyUyMHByZXNlbnRhdGlvbnxlbnwwfHx8fDE3NjQzMjEwMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students presentation"
+    },
+    {
+      "id": "event-banner-1",
+      "description": "Banner for Innovate & Create Hackathon.",
+      "imageUrl": "https://images.unsplash.com/photo-1626908013351-800ddd734b8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVjaCUyMGFic3RyYWN0fGVufDB8fHx8MTc2NDI1NTUwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech abstract"
+    },
+    {
+      "id": "event-banner-2",
+      "description": "Banner for AI & Machine Learning Workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1699602048528-5311af9da7f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxBSSUyMHJvYm90aWNzfGVufDB8fHx8MTc2NDMyMTAwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "AI robotics"
+    },
+    {
+      "id": "event-banner-3",
+      "description": "Banner for Startup Pitch Night.",
+      "imageUrl": "https://images.unsplash.com/photo-1590097520505-416422f07ad1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdGFydHVwJTIwcGl0Y2h8ZW58MHx8fHwxNzY0MjE5NzUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "startup pitch"
+    },
+    {
+      "id": "event-banner-4",
+      "description": "Banner for UI/UX Design Sprint.",
+      "imageUrl": "https://images.unsplash.com/photo-1597534458220-9fb4969f2df5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZXNpZ24lMjB3aXJlZnJhbWV8ZW58MHx8fHwxNzY0MjgwMDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design wireframe"
+    },
+    {
+      "id": "event-banner-5",
+      "description": "Banner for Annual Tech Fest.",
+      "imageUrl": "https://images.unsplash.com/photo-1633701945987-d21c145a07b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwZmVzdGl2YWx8ZW58MHx8fHwxNzY0MzIxMDA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech festival"
+    },
+    {
+      "id": "event-banner-6",
+      "description": "Banner for Guest Lecture on Quantum Computing.",
+      "imageUrl": "https://images.unsplash.com/photo-1681908571122-97f349e1ace0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxxdWFudHVtJTIwY29tcHV0aW5nfGVufDB8fHx8MTc2NDMwOTkxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quantum computing"
+    }
+  ]
 }
