@@ -12,8 +12,10 @@ import { Badge } from "@/components/ui/badge";
 import { Calendar, MapPin, Users, Ticket } from "lucide-react";
 import { formatDate } from "@/lib/utils";
 
+type RecommendedEvent = Event & { relevanceScore?: number };
+
 interface EventCardProps {
-  event: Event;
+  event: RecommendedEvent;
   isRecommended?: boolean;
   relevanceScore?: number;
 }
@@ -21,6 +23,7 @@ interface EventCardProps {
 export function EventCard({ event, isRecommended = false, relevanceScore }: EventCardProps) {
   const seatsAvailable = event.seatsLeft > 0;
   const isToday = new Date(event.date).toDateString() === new Date().toDateString();
+  const finalRelevanceScore = relevanceScore ?? event.relevanceScore;
 
   return (
     <Card className="flex flex-col overflow-hidden">
@@ -36,7 +39,7 @@ export function EventCard({ event, isRecommended = false, relevanceScore }: Even
         <div className="absolute top-2 left-2 flex gap-2">
             {isToday && <Badge>Today</Badge>}
             {!seatsAvailable && <Badge variant="destructive">Full</Badge>}
-            {isRecommended && relevanceScore && <Badge variant="secondary">Relevance: {Math.round(relevanceScore * 100)}%</Badge>}
+            {isRecommended && finalRelevanceScore && <Badge variant="secondary">Relevance: {Math.round(finalRelevanceScore * 100)}%</Badge>}
         </div>
       </div>
       <CardHeader>
